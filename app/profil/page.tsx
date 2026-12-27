@@ -18,17 +18,17 @@ export default function ProfilePage() {
       <PageHeading title="Profil CV Yulia Karya">
         Perusahaan jasa kontraktor dan renovasi bangunan yang berbasis di Bali.
       </PageHeading>
-      <div className="site-shell section-space detail-layout">
-        <div className="profile-main">
-          <section className="copy-section" aria-labelledby="about-title">
-            <h2 id="about-title">Tentang Kami</h2>
-            <p>CV Yulia Karya melayani {company.areas}. Kami berpengalaman mengerjakan pembangunan rumah tinggal dan vila, renovasi, pembuatan dak, pagar, kanopi, serta perbaikan bangunan.</p>
-          </section>
-          <section className="copy-section" aria-labelledby="vision-title">
+      <div className="site-shell section-space profile-layout">
+        <section className="profile-panel profile-about" aria-labelledby="about-title">
+          <h2 id="about-title">Tentang Kami</h2>
+          <p>CV Yulia Karya melayani {company.areas}. Kami berpengalaman mengerjakan pembangunan rumah tinggal dan vila, renovasi, pembuatan dak, pagar, kanopi, serta perbaikan bangunan.</p>
+        </section>
+        <div className="profile-principles">
+          <section className="profile-panel profile-vision" aria-labelledby="vision-title">
             <h2 id="vision-title">Visi</h2>
             <p>Menjadi mitra kontraktor terpercaya di Bali dengan pengerjaan yang rapi, material berkualitas, dan harga yang transparan.</p>
           </section>
-          <section className="copy-section" aria-labelledby="mission-title">
+          <section className="profile-panel profile-mission" aria-labelledby="mission-title">
             <h2 id="mission-title">Misi</h2>
             <ul className="mission-list">
               {commitments.map((commitment) => (
@@ -37,13 +37,6 @@ export default function ProfilePage() {
             </ul>
           </section>
         </div>
-        <aside className="promotion profile-promotion" aria-labelledby="promo-title">
-          <Icon name="gift" size={29} />
-          <div>
-            <h2 id="promo-title">Gratis 1 unit AC</h2>
-            <p>Promo untuk setiap proyek pembangunan dari nol hingga finishing.</p>
-          </div>
-        </aside>
       </div>
       <div className="site-shell before-footer"><ProjectInquiry /></div>
     </>

@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "./_components/icon";
-import { ProjectGrid, ProjectInquiry, ServiceGrid } from "./_components/sections";
+import { PhotoGrid } from "./_components/photo-grid";
+import { ProjectInquiry, ServiceGrid } from "./_components/sections";
 import { company, projects, services, whatsappUrl } from "./_components/site-content";
 
 export default function Home() {
@@ -17,7 +18,7 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <a className="button button-accent" href={whatsappUrl()}>
-                Minta Penawaran Gratis <Icon name="arrow-up-right" size={18} />
+                Minta Penawaran <Icon name="arrow-up-right" size={18} />
               </a>
               <Link className="button button-outline" href="/portofolio">
                 Lihat Portofolio <Icon name="arrow-right" size={18} />
@@ -64,24 +65,20 @@ export default function Home() {
       </section>
 
       <section className="profile-preview" aria-labelledby="profile-heading">
-        <div className="site-shell section-space profile-preview-layout">
+        <div className="site-shell section-space profile-preview-content">
           <div className="section-heading">
             <h2 id="profile-heading">CV Yulia Karya</h2>
             <p>Kontraktor berbasis di Tabanan yang menggunakan material premium dan tenaga berpengalaman untuk pekerjaan struktur, renovasi, dan finishing di Bali.</p>
-            <Link className="text-link section-link" href="/profil">Kenali kami <Icon name="arrow-right" size={18} /></Link>
           </div>
-          <div className="promotion">
-            <Icon name="gift" size={26} />
-            <div><h3>Gratis 1 unit AC</h3><p>Untuk setiap proyek pembangunan dari nol hingga finishing.</p></div>
-          </div>
+          <Link className="text-link" href="/profil">Kenali kami <Icon name="arrow-right" size={18} /></Link>
         </div>
       </section>
 
       <section className="site-shell section-space" aria-labelledby="projects-heading">
         <div className="section-heading">
-          <h2 id="projects-heading">Contoh Proyek Kami</h2>
+          <h2 id="projects-heading">Contoh Proyek</h2>
         </div>
-        <ProjectGrid items={projects.slice(0, 2)} />
+        <PhotoGrid items={projects.slice(0, 4)} variant="portfolio" />
         <Link className="text-link section-link" href="/portofolio">Lihat portofolio <Icon name="arrow-right" size={18} /></Link>
       </section>
 
